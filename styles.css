@@ -1,0 +1,210 @@
+/* Reset basic spacing styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Base Body Style: Dark theme using deep blues */
+body {
+  background-color: #030a16; /* Deep midnight blue */
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 4%;
+  background: linear-gradient(to bottom, rgba(3, 10, 22, 0.9), transparent);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.logo {
+  color: #00d2ff; /* Electric Blue primary accent */
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.navbar nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #00d2ff; /* Blue highlight on hover */
+}
+
+/* Hero Slideshow Container */
+.hero-slideshow {
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 4%;
+  transition: background-image 1s ease-in-out; /* Smooth fade between slides */
+}
+
+/* Dark overlay to make text readable */
+.hero-slideshow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+      to right,
+      #030a16 rgba(3, 10, 22, 0.4),
+      transparent
+    ),
+    linear-gradient(to top, #030a16, transparent);
+  z-index: 1;
+}
+
+.slide-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.slide-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.slide-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.play-btn {
+  background-color: #00d2ff;
+  color: #030a16;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+  background-color: #0099cc;
+}
+
+/* Movie Rows & Layout */
+.movie-containers {
+  padding: 40px 4%;
+  position: relative;
+  top: -50px; /* Pulls rows slightly into the hero section banner style */
+  z-index: 3;
+}
+
+.category-row {
+  margin-bottom: 40px;
+}
+
+.category-row h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #e2e8f0;
+}
+
+.movie-grid {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 15px 0;
+}
+
+/* Hide scrollbar for clean aesthetic */
+.movie-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* THE SMOOTH POP-UP / ZOOM HOVER ANIMATION EFFECT */
+.movie-card {
+  position: relative;
+  min-width: 200px;
+  height: 300px;
+  background-color: #0f172a;
+  border: 2px solid #1e293b;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+
+  /* Setup the transition physics for a smooth response */
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s,
+    box-shadow 0.4s;
+}
+
+/* Placeholder box styling until you add real image links */
+.poster-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  color: #38bdf8;
+}
+
+/* Hidden popup information window inside the card */
+.hover-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to top, rgba(3, 10, 22, 1) 70%, transparent);
+  opacity: 0; /* Hidden by default */
+  transform: translateY(20px); /* Pushed slightly downward */
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.hover-info h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #00d2ff;
+}
+
+.hover-info p {
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+/* Triggered when mouse hovers over the movie card */
+.movie-card:hover {
+  transform: scale(1.15); /* Pops outward visually */
+  border-color: #00d2ff; /* Lights up with our primary blue accent */
+  box-shadow: 0 10px 25px rgba(0, 210, 255, 0.3); /* Adds a subtle blue aura glow */
+  z-index: 10;
+}
+
+/* Makes the hidden details slide into view during hover */
+.movie-card:hover .hover-info {
+  opacity: 1;
+  transform: translateY(0);
+}

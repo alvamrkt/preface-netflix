@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlueFlix - Sci-Fi Streaming</title>
+    <!-- Linking our external CSS file for styling -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+      <div class="logo">BLUEFLIX</div>
+      <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">Movies</a>
+        <a href="#">Sci-Fi</a>
+        <a href="#">My List</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section: The Top 5 Sci-Fi Slideshow -->
+    <section class="hero-slideshow">
+      <div class="slide-container" id="slideshow">
+        <!-- JavaScript will dynamically inject the active movie details here -->
+        <div class="slide-content">
+          <h1 id="hero-title">Loading Movie...</h1>
+          <p id="hero-desc">Movie description will appear here.</p>
+          <button class="play-btn">Play</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Movie Categories Rows -->
+    <!-- Movie Categories Rows -->
+    <main class="movie-containers">
+      <!-- Category 1: Trending Sci-Fi -->
+      <div class="category-row">
+        <h2>Trending Sci-Fi</h2>
+        <div class="movie-grid">
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1464802686167-b939a6910659?q=80&w=400"
+              alt="Interstellar"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Interstellar</h3>
+              <p>A team of explorers travel through a wormhole in space.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=400"
+              alt="Blade Runner"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Blade Runner 2049</h3>
+              <p>A new blade runner unearths a long-buried secret.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=400"
+              alt="The Matrix"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>The Matrix</h3>
+              <p>A computer hacker learns about the true nature of reality.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=400"
+              alt="Dune"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Dune</h3>
+              <p>
+                A noble family becomes embroiled in a war for a desert planet.
+              </p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=400"
+              alt="Inception"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Inception</h3>
+              <p>A thief who steals corporate secrets through dream-sharing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 2: Classic Cyberpunk -->
+      <div class="category-row">
+        <h2>Classic Cyberpunk</h2>
+        <div class="movie-grid">
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=400"
+              alt="Akira"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Akira</h3>
+              <p>A secret military project endangers Neo-Tokyo.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=400"
+              alt="Ghost in the Shell"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Ghost in the Shell</h3>
+              <p>A cyborg policewoman hunts a powerful hacker.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=400"
+              alt="Minority Report"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Minority Report</h3>
+              <p>Arresting murderers before they commit crimes.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?q=80&w=400"
+              alt="Total Recall"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Total Recall</h3>
+              <p>A worker discovers his memories have been altered.</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img
+              src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400"
+              alt="Tron"
+              class="movie-poster"
+            />
+            <div class="hover-info">
+              <h3>Tron: Legacy</h3>
+              <p>A young man is pulled into a digital world.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Linking our JavaScript file for behavior -->
+    <script src="script.js"></script>
+  </body>
+</html>
